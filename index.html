@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anup Kumar — Research</title>
+<meta name="description" content="Anup Kumar’s papers, Lean 4 proofs and questions about Markov chains, number theory, voting and quantum optimization.">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body id="top">
+<a href="#papers" class="skip">Skip to publications</a>
+<header><nav class="wrap"><a href="#top" class="brand"><strong>AK</strong><span>Research</span></a>
+<div class="navlinks"><a href="#papers">Publications</a><a href="#questions">Open questions</a><a href="#collaborate">Collaborate <span>↗</span></a></div></nav></header>
+<main>
+<section class="intro wrap">
+<div>
+<div class="label"><i></i> Personal research</div>
+<h1>Anup Kumar</h1>
+<p class="lead">I study mathematics and computer science in my spare time. I’m drawn to questions I can explore with a small example and check with a formal proof.</p>
+<p class="subjects"><span>Formal verification</span> · <span>Markov chains</span> · <span>Number theory</span> · <span>Computational social choice</span></p>
+<div class="profiles"><a href="https://scholar.google.com/citations?user=2La1zGoAAAAJ">Google Scholar</a><a href="https://orcid.org/0009-0006-0409-2784">ORCID</a><a href="https://github.com/akz4ol">GitHub</a><a href="https://x.com/akz4p">X</a></div>
+</div>
+<figure class="art" aria-label="Interactive mathematical curves">
+<svg id="drawing" viewBox="-240 -190 480 380" role="img" aria-label="A geometric drawing made by a point on a circle rolling inside another circle"></svg>
+<figcaption><span aria-live="polite" id="ratio">Hypotrochoid</span><div><button aria-label="Previous curve" id="prev">←</button><button aria-label="Next curve" id="next">→</button></div></figcaption>
+</figure>
+</section>
+<section class="wrap" id="papers">
+<div class="heading"><h2>Publications <sup>03</sup></h2><div class="filters" aria-label="Filter publications" role="group"><button aria-pressed="true">All</button><button aria-pressed="false">Preprints</button><button aria-pressed="false">Book chapter</button></div></div>
+<article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="https://doi.org/10.5281/zenodo.25763507">Stationary masses and arithmetic exceptions for a three-state covariance optimum</a></h3><p>How negative can covariance get in a reversible three-state chain? For rational joint laws with positive stationary masses, the sharp coefficient has algebraic degree at most seven. If a mass is ½, the bound falls to four.</p>
+<div class="resources"><a class="read" href="https://doi.org/10.5281/zenodo.25763507">Read preprint ↗</a>
+<a href="https://github.com/akz4ol/stationary-masses-covariance">Code ↗</a>
+<a href="https://x.com/akz4p/status/2137961652561867063">X thread ↗</a></div><a class="doi" href="https://doi.org/10.5281/zenodo.25763507">DOI 10.5281/zenodo.25763507</a>
+<details><summary>Verify the results</summary><p>Lean 4 checks the main algebraic and counting results. The proof guide maps the claims to their formal statements. For a full replay, follow the <a href="https://github.com/akz4ol/stationary-masses-covariance#verify">setup instructions</a> for the pinned dependencies.</p><a href="https://github.com/akz4ol/stationary-masses-covariance/blob/v1.0.0/Proofs/CLAIMS.md">Proof guide ↗</a> · <a href="https://github.com/akz4ol/stationary-masses-covariance/tree/v1.0.0">Version 1.0.0 ↗</a><p><a href="https://doi.org/10.5281/zenodo.25707120">Software DOI 10.5281/zenodo.25707120</a></p></details>
+</div><div class="gallery">
+<a class="figurelink" href="assets/markov-degree.png" data-caption="Stationary masses of ¼, ¼ and ½ illustrate the drop in the degree bound from seven to four."><img src="assets/markov-degree.png" alt="Stationary masses of ¼, ¼ and ½ illustrate the drop in the degree bound from seven to four."></a>
+<a class="figurelink" href="assets/markov-transition.png" data-caption="A chain swaps states 1 and 2 and fixes state 3 with probability 99%. Otherwise it draws from (¼, ¼, ½)."><img src="assets/markov-transition.png" alt="A chain swaps states 1 and 2 and fixes state 3 with probability 99%. Otherwise it draws from (¼, ¼, ½)."></a>
+<div class="gallerybar"><button class="zoom">Enlarge figure ↗</button>
+<button class="cycle">Figure 1 / 2 &nbsp; →</button>
+</div></div></article>
+<article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="https://doi.org/10.5281/zenodo.25763663">The complexity of voter deletion near alignment</a></h3><p>When can removing voters change a majority decision? I classify the computational difficulty by how far the ballots are from a common order and by the logical form of the desired outcome.</p>
+<div class="resources"><a class="read" href="https://doi.org/10.5281/zenodo.25763663">Read preprint ↗</a>
+<a href="https://github.com/akz4ol/voter-deletion-near-alignment">Code ↗</a>
+<a href="https://x.com/akz4p/status/2137961950399402068">X thread ↗</a></div><a class="doi" href="https://doi.org/10.5281/zenodo.25763663">DOI 10.5281/zenodo.25763663</a>
+<details><summary>Verify the results</summary><p>Lean 4 checks central decision equivalences and selected size bounds. Python tests cover finite examples. The complexity arguments are in the paper. With Lean 4.33.1 and Python 3.9 or later installed, run <code>sh verify.sh</code> in the extracted archive.</p><a href="https://github.com/akz4ol/voter-deletion-near-alignment/blob/v1.0.0/Audit.lean">Lean audit ↗</a> · <a href="https://github.com/akz4ol/voter-deletion-near-alignment/tree/v1.0.0">Version 1.0.0 ↗</a><p><a href="https://doi.org/10.5281/zenodo.25689066">Software DOI 10.5281/zenodo.25689066</a></p></details>
+</div><div class="gallery">
+<a class="figurelink" href="assets/voter-majority.png" data-caption="Removing the third voter turns two 3–2 wins into 2–2 ties. Both issues fail under strict majority."><img src="assets/voter-majority.png" alt="Removing the third voter turns two 3–2 wins into 2–2 ties. Both issues fail under strict majority."></a>
+<a class="figurelink" href="assets/voter-grid.png" data-caption="A separate example of grid avoidance. Four of twenty points escape both boxes, at (1,4), (2,4), (4,1) and (5,1)."><img src="assets/voter-grid.png" alt="A separate example of grid avoidance. Four of twenty points escape both boxes, at (1,4), (2,4), (4,1) and (5,1)."></a>
+<div class="gallerybar"><button class="zoom">Enlarge figure ↗</button>
+<button class="cycle">Figure 1 / 2 &nbsp; →</button>
+</div></div></article>
+<article data-type="2"><div class="paper"><div class="label">2025 &nbsp; / &nbsp; Book chapter &nbsp; / &nbsp; Emerald</div><h3><a href="https://doi.org/10.1108/978-1-83549-109-620251004">Quantum Computing’s Role in Advancing Sustainability</a></h3><p>Which sustainability decisions can we model with binary choices? In Chapter 4 of <em>Digital Transformation for Business Sustainability and Growth in Emerging Markets</em>, I examine the possibilities and limits of quantum annealing.</p>
+<div class="resources"><a class="read" href="https://www.emerald.com/books/edited-volume/16959/chapter-abstract/93951207/Quantum-Computing-s-Role-in-Advancing">Publisher abstract ↗</a>
+<a href="https://x.com/akz4p/status/2137966711815197134">X thread ↗</a></div><a class="doi" href="https://doi.org/10.1108/978-1-83549-109-620251004">DOI 10.1108/978-1-83549-109-620251004</a>
+</div><div class="gallery">
+<a class="figurelink" href="assets/two-vans.png" data-caption="Two vans share one charger. A day and a night slot illustrate a scheduling puzzle from the companion thread."><img src="assets/two-vans.png" alt="Two vans share one charger. A day and a night slot illustrate a scheduling puzzle from the companion thread."></a>
+<div class="gallerybar"><button class="zoom">Enlarge figure ↗</button>
+</div></div></article>
+</section>
+<section class="band" id="questions"><div class="wrap"><div class="heading"><h2>Open questions</h2><span class="label">Research directions</span></div>
+<p>These are questions I’m exploring. If you know a result that settles one, I’d love a reference.</p>
+<details open><summary>Can the half-mass bound be attained?</summary><p>Find a strictly positive rational three-state joint law with a stationary mass of ½ whose sharp coefficient has degree exactly four. Can you certify both irreducibility and global optimality, or prove a smaller bound?</p><a href="https://github.com/akz4ol/stationary-masses-covariance/blob/main/RESEARCH_QUESTIONS.md">Explore the examples ↗</a></details>
+<details><summary>What changes when voters have different weights?</summary><p>Keep the distance to alignment measured in voters, but count majorities by total weight. For a target in 2-CNF, can a small number of distinct weights help preserve tractability? Start with two weights and compare a proposed algorithm against exhaustive search.</p><a href="https://github.com/akz4ol/voter-deletion-near-alignment/blob/main/ReviewCheck.py">See the unweighted tests ↗</a></details>
+<details><summary>When does annealing help with charging schedules?</summary><p>Extend the two-van puzzle to a fleet with deadlines and varying grid emissions. Compare a classical scheduling solver and a quantum annealer on the same instances. Track feasible solutions, elapsed time and estimated emissions, including the cost of preparing each model.</p><a href="https://x.com/akz4p/status/2137966711815197134">Start with the puzzle ↗</a></details>
+</div></section>
+<section id="collaborate" class="wrap"><div class="label"><i></i> Collaboration</div><h2>Have a counterexample?</h2>
+<p>I welcome independent proof checks, related papers and small experiments. For code or a mathematical example, open a GitHub issue with the claim, your input and what you found. For a quantum benchmark or a new research idea, reach me on X.</p>
+<div class="profiles"><a href="https://github.com/akz4ol/stationary-masses-covariance/issues">Markov chains</a><a href="https://github.com/akz4ol/voter-deletion-near-alignment/issues">Voting</a><a href="https://x.com/akz4p">@akz4p</a></div>
+</section></main>
+<footer class="wrap"><p>© Anup Kumar · Preprints <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Verification code MIT</p><a href="#top">Back to top ↑</a></footer>
+<dialog aria-label="Expanded illustration"><button id="close">Close ×</button><img alt=""><p></p></dialog>
+</body></html>
