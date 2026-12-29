@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anup Kumar — Research</title>
-<meta name="description" content="Anup Kumar’s papers, Lean 4 proofs and questions about Markov chains, number theory, voting and quantum optimization.">
+<meta name="description" content="Anup Kumar’s papers, Lean 4 proofs and questions about Markov chains, number theory, voting, autoencoders, packet routing and quantum optimization.">
 <link rel="stylesheet" href="site.css">
 <script src="site.js" defer></script>
 </head>
@@ -27,7 +27,27 @@
 </figure>
 </section>
 <section class="wrap" id="papers">
-<div class="heading"><h2>Publications <sup>03</sup></h2><div class="filters" aria-label="Filter publications" role="group"><button aria-pressed="true">All</button><button aria-pressed="false">Preprints</button><button aria-pressed="false">Book chapter</button></div></div>
+<div class="heading"><h2>Publications <sup>05</sup></h2><div class="filters" aria-label="Filter publications" role="group"><button aria-pressed="true">All</button><button aria-pressed="false">Preprints</button><button aria-pressed="false">Book chapter</button></div></div>
+<article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="https://doi.org/10.5281/zenodo.25750241">Exact Error Floors for Autoencoders on Closed Manifolds, and Five Linear Features for Rotations</a></h3><p>Squeeze points on a circle or sphere into a code of the same dimension and some must come back wrong. How small can that region be? The paper gives an exact answer on spheres. It also shows that a 3 × 3 rotation matrix is determined by five linear combinations of its entries.</p>
+<div class="resources"><a class="read" href="https://doi.org/10.5281/zenodo.25750241">Read preprint ↗</a>
+<a href="https://github.com/akz4ol/autoencoder-floors">Code ↗</a></div><a class="doi" href="https://doi.org/10.5281/zenodo.25750241">DOI 10.5281/zenodo.25750241</a>
+<details><summary>Verify the results</summary><p>Lean 4 checks the error floor, the autoencoder that attains it on spheres and the five-feature code. Four results are proved only on paper, including the measure bound on general manifolds. The mathematics, proofs and text were produced with Claude, an AI model by Anthropic. Run <code>sh verify.sh</code> in the repository.</p><a href="https://github.com/akz4ol/autoencoder-floors#check-the-proofs">Proof guide ↗</a> · <a href="https://github.com/akz4ol/autoencoder-floors/tree/v1.0.0">Version 1.0.0 ↗</a><p><a href="https://doi.org/10.5281/zenodo.25765346">Software DOI 10.5281/zenodo.25765346</a></p></details>
+</div><div class="gallery">
+<a class="figurelink" href="assets/autoencoder-floor.png" data-caption="On a circle, a round trip that stretches distances by at most K leaves a blind spot of 180°/(K+1) on each side of its worst point: 90° for K = 1, 45° for K = 3 and 18° for K = 9."><img src="assets/autoencoder-floor.png" alt="On a circle, a round trip that stretches distances by at most K leaves a blind spot of 180°/(K+1) on each side of its worst point: 90° for K = 1, 45° for K = 3 and 18° for K = 9."></a>
+<a class="figurelink" href="assets/rotation-five.png" data-caption="Five combinations of the entries of a rotation matrix. No turn gives 0, 0, 0, 1, −1 and a quarter turn gives 0, 0, 0, 0, 1. No two rotations share all five numbers."><img src="assets/rotation-five.png" alt="Five combinations of the entries of a rotation matrix. No turn gives 0, 0, 0, 1, −1 and a quarter turn gives 0, 0, 0, 0, 1. No two rotations share all five numbers."></a>
+<div class="gallerybar"><button class="zoom">Enlarge figure ↗</button>
+<button class="cycle">Figure 1 / 2 &nbsp; →</button>
+</div></div></article>
+<article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="https://doi.org/10.5281/zenodo.25725618">The Price of Anarchy of FIFO Packet Routing on Linear Multigraphs</a></h3><p>Packets cross a chain of junctions, and each takes the fastest road for itself. How much later does the last one arrive than under central control? The paper finds the exact worst ratio for every number of layers. Over all of them it is e/(e − 1), about 1.58.</p>
+<div class="resources"><a class="read" href="https://doi.org/10.5281/zenodo.25725618">Read preprint ↗</a>
+<a href="https://github.com/akz4ol/fifo-packet-routing-poa">Code ↗</a></div><a class="doi" href="https://doi.org/10.5281/zenodo.25725618">DOI 10.5281/zenodo.25725618</a>
+<details><summary>Verify the results</summary><p>Lean 4 checks the upper bounds, the examples and the limits. Two Python programs replay the examples and test the bounds on random networks. The mathematics, proofs and text were produced with Claude, an AI model by Anthropic. Run <code>sh verify.sh</code> in the repository.</p><a href="https://github.com/akz4ol/fifo-packet-routing-poa#check-the-proofs">Proof guide ↗</a> · <a href="https://github.com/akz4ol/fifo-packet-routing-poa/tree/v1.0.0">Version 1.0.0 ↗</a><p><a href="https://doi.org/10.5281/zenodo.25765362">Software DOI 10.5281/zenodo.25765362</a></p></details>
+</div><div class="gallery">
+<a class="figurelink" href="assets/fifo-eleven.png" data-caption="Eleven packets on two layers. If everyone picks the fastest road, the last packet arrives at time 7. If three take the long roads, all arrive by time 5. The example is due to Senge."><img src="assets/fifo-eleven.png" alt="Eleven packets on two layers. If everyone picks the fastest road, the last packet arrives at time 7. If three take the long roads, all arrive by time 5. The example is due to Senge."></a>
+<a class="figurelink" href="assets/fifo-layers.png" data-caption="Worst ratio by number of layers: 1, 7/5 and 10/7 for one to three layers, then 1.463, 1.487, 1.504, 1.515 and 1.523 for four to eight, approaching e/(e − 1), about 1.582."><img src="assets/fifo-layers.png" alt="Worst ratio by number of layers: 1, 7/5 and 10/7 for one to three layers, then 1.463, 1.487, 1.504, 1.515 and 1.523 for four to eight, approaching e/(e − 1), about 1.582."></a>
+<div class="gallerybar"><button class="zoom">Enlarge figure ↗</button>
+<button class="cycle">Figure 1 / 2 &nbsp; →</button>
+</div></div></article>
 <article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="https://doi.org/10.5281/zenodo.25763507">Stationary masses and arithmetic exceptions for a three-state covariance optimum</a></h3><p>How negative can covariance get in a reversible three-state chain? For rational joint laws with positive stationary masses, the sharp coefficient has algebraic degree at most seven. If a mass is ½, the bound falls to four.</p>
 <div class="resources"><a class="read" href="https://doi.org/10.5281/zenodo.25763507">Read preprint ↗</a>
 <a href="https://github.com/akz4ol/stationary-masses-covariance">Code ↗</a>
@@ -62,12 +82,13 @@
 <p>These are questions I’m exploring. If you know a result that settles one, I’d love a reference.</p>
 <details open><summary>Can the half-mass bound be attained?</summary><p>Find a strictly positive rational three-state joint law with a stationary mass of ½ whose sharp coefficient has degree exactly four. Can you certify both irreducibility and global optimality, or prove a smaller bound?</p><a href="https://github.com/akz4ol/stationary-masses-covariance/blob/main/RESEARCH_QUESTIONS.md">Explore the examples ↗</a></details>
 <details><summary>What changes when voters have different weights?</summary><p>Keep the distance to alignment measured in voters, but count majorities by total weight. For a target in 2-CNF, can a small number of distinct weights help preserve tractability? Start with two weights and compare a proposed algorithm against exhaustive search.</p><a href="https://github.com/akz4ol/voter-deletion-near-alignment/blob/main/ReviewCheck.py">See the unweighted tests ↗</a></details>
+<details><summary>How few numbers describe a four-dimensional rotation?</summary><p>Five linear features are enough for rotations in three dimensions, and that is the minimum. In four dimensions the smallest number lies between 7 and 11. Can you find a linear code with ten features, or prove that there is none?</p><a href="https://github.com/akz4ol/autoencoder-floors">See the paper and search code ↗</a></details>
 <details><summary>When does annealing help with charging schedules?</summary><p>Extend the two-van puzzle to a fleet with deadlines and varying grid emissions. Compare a classical scheduling solver and a quantum annealer on the same instances. Track feasible solutions, elapsed time and estimated emissions, including the cost of preparing each model.</p><a href="https://x.com/akz4p/status/2137966711815197134">Start with the puzzle ↗</a></details>
 </div></section>
 <section id="collaborate" class="wrap"><div class="label"><i></i> Collaboration</div><h2>Have a counterexample?</h2>
 <p>I welcome independent proof checks, related papers and small experiments. For code or a mathematical example, open a GitHub issue with the claim, your input and what you found. For a quantum benchmark or a new research idea, reach me on X.</p>
-<div class="profiles"><a href="https://github.com/akz4ol/stationary-masses-covariance/issues">Markov chains</a><a href="https://github.com/akz4ol/voter-deletion-near-alignment/issues">Voting</a><a href="https://x.com/akz4p">@akz4p</a></div>
+<div class="profiles"><a href="https://github.com/akz4ol/stationary-masses-covariance/issues">Markov chains</a><a href="https://github.com/akz4ol/voter-deletion-near-alignment/issues">Voting</a><a href="https://github.com/akz4ol/autoencoder-floors/issues">Autoencoders</a><a href="https://github.com/akz4ol/fifo-packet-routing-poa/issues">Packet routing</a><a href="https://x.com/akz4p">@akz4p</a></div>
 </section></main>
-<footer class="wrap"><p>© Anup Kumar · Preprints <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Verification code MIT</p><a href="#top">Back to top ↑</a></footer>
+<footer class="wrap"><p>© Anup Kumar · Preprints <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Code MIT or Apache 2.0, see each repository</p><a href="#top">Back to top ↑</a></footer>
 <dialog aria-label="Expanded illustration"><button id="close">Close ×</button><img alt=""><p></p></dialog>
 </body></html>
