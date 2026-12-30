@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anup Kumar — Research</title>
-<meta name="description" content="Anup Kumar’s papers, Lean 4 proofs and questions about Markov chains, number theory, voting, autoencoders, packet routing and quantum optimization.">
+<meta name="description" content="Anup Kumar’s papers, Lean 4 proofs and questions about Markov chains, number theory, voting, autoencoders, packet routing, quantum circuits and quantum optimization.">
 <link rel="stylesheet" href="site.css">
 <script src="site.js" defer></script>
 </head>
@@ -27,7 +27,7 @@
 </figure>
 </section>
 <section class="wrap" id="papers">
-<div class="heading"><h2>Publications <sup>05</sup></h2><div class="filters" aria-label="Filter publications" role="group"><button aria-pressed="true">All</button><button aria-pressed="false">Preprints</button><button aria-pressed="false">Book chapter</button></div></div>
+<div class="heading"><h2>Publications <sup>08</sup></h2><div class="filters" aria-label="Filter publications" role="group"><button aria-pressed="true">All</button><button aria-pressed="false">Preprints</button><button aria-pressed="false">Book chapter</button></div></div>
 <article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="https://doi.org/10.5281/zenodo.25750241">Exact Error Floors for Autoencoders on Closed Manifolds, and Five Linear Features for Rotations</a></h3><p>Squeeze points on a circle or sphere into a code of the same dimension and some must come back wrong. How small can that region be? The paper gives an exact answer on spheres. It also shows that a 3 × 3 rotation matrix is determined by five linear combinations of its entries.</p>
 <div class="resources"><a class="read" href="https://doi.org/10.5281/zenodo.25750241">Read preprint ↗</a>
 <a href="https://github.com/akz4ol/autoencoder-floors">Code ↗</a>
@@ -72,6 +72,30 @@
 <div class="gallerybar"><button class="zoom">Enlarge figure ↗</button>
 <button class="cycle">Figure 1 / 2 &nbsp; →</button>
 </div></div></article>
+<article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="https://doi.org/10.5281/zenodo.25759093">Exact stabilizer rank of six square-root phase states</a></h3><p>How many stabilizer states does it take to write six copies of a square-root phase state? Seven or eight were possible. This research draft gives a computer-assisted argument that the answer is eight, and that n copies need at least n + 2 for every n ≥ 6.</p>
+<div class="resources"><a class="read" href="https://doi.org/10.5281/zenodo.25759093">Read preprint ↗</a>
+<a href="https://zenodo.org/records/25759093/files/phase-rank-source-v1.zip?download=1">Code (zip) ↗</a></div><a class="doi" href="https://doi.org/10.5281/zenodo.25759093">DOI 10.5281/zenodo.25759093</a>
+<details><summary>Verify the results</summary><p>Lean 4 checks the eight-term identity, the numerical contradictions and the inequalities for more copies. The search behind the lower bound runs in Python and C++, and the reductions are written proofs. The complete proof awaits independent review.</p><a href="https://zenodo.org/records/25759093">Paper, sources and code on Zenodo ↗</a></details>
+</div><div class="gallery">
+<a class="figurelink" href="assets/stabilizer-six.png" data-caption="Possible number of terms for six to ten copies. Six copies need exactly 8. The ranges for seven to ten copies are now 9 to 12, 10 to 15, 11 to 18 and 12 to 24."><img src="assets/stabilizer-six.png" alt="Possible number of terms for six to ten copies. Six copies need exactly 8. The ranges for seven to ten copies are now 9 to 12, 10 to 15, 11 to 18 and 12 to 24."></a>
+<div class="gallerybar"><button class="zoom">Enlarge figure ↗</button>
+</div></div></article>
+<article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="https://doi.org/10.5281/zenodo.25759227">Stabilizer ranks after measuring six face states</a></h3><p>Measure a Pauli check on six copies of the Bravyi–Kitaev face state. How complex is what remains? The paper computes the stabilizer rank for both outcomes of every check. It uses the answer to restrict which terms can appear in a shortest decomposition.</p>
+<div class="resources"><a class="read" href="https://doi.org/10.5281/zenodo.25759227">Read preprint ↗</a>
+<a href="https://zenodo.org/records/25759227/files/face-projections.zip?download=1">Code (zip) ↗</a></div><a class="doi" href="https://doi.org/10.5281/zenodo.25759227">DOI 10.5281/zenodo.25759227</a>
+<details><summary>Verify the results</summary><p>Lean 4 checks the identity for a new six-term decomposition and a sign obstruction. The enumeration and the reductions are outside Lean. The complete proof awaits independent review.</p><a href="https://zenodo.org/records/25759227">Paper, sources and code on Zenodo ↗</a></details>
+</div><div class="gallery">
+<a class="figurelink" href="assets/face-measure.png" data-caption="Stabilizer rank after measuring a check of weight one to six. Outcome +1 leaves 6, 6, 6, 5, 6, 4. Outcome −1 leaves 6, 3, 6, 4, 6, 4."><img src="assets/face-measure.png" alt="Stabilizer rank after measuring a check of weight one to six. Outcome +1 leaves 6, 6, 6, 5, 6, 4. Outcome −1 leaves 6, 3, 6, 4, 6, 4."></a>
+<div class="gallerybar"><button class="zoom">Enlarge figure ↗</button>
+</div></div></article>
+<article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="https://doi.org/10.5281/zenodo.25759211">Counting CNOT circuits on directed architectures</a></h3><p>How many CNOT gates does a typical linear map need? Counting circuits up to swaps of commuting gates shows that more than 81.54% of invertible 18-bit maps need at least 53. The paper also finds how fast the number of circuits grows on large regular architectures.</p>
+<div class="resources"><a class="read" href="https://doi.org/10.5281/zenodo.25759211">Read preprint ↗</a>
+<a href="https://zenodo.org/records/25759211/files/cnot-counting.zip?download=1">Code (zip) ↗</a></div><a class="doi" href="https://doi.org/10.5281/zenodo.25759211">DOI 10.5281/zenodo.25759211</a>
+<details><summary>Verify the results</summary><p>Lean 4 checks the two integer comparisons behind the 18-bit bound. The link from those numbers to circuits and the growth result are written proofs. The analytic argument awaits independent review.</p><a href="https://zenodo.org/records/25759211">Paper, sources and code on Zenodo ↗</a></details>
+</div><div class="gallery">
+<a class="figurelink" href="assets/cnot-eighteen.png" data-caption="More than 81.54% of invertible 18-bit linear maps need at least 53 CNOT gates. The first size where the worst map needs more than 3(n − 1) gates is now known to lie between 8 and 18 wires."><img src="assets/cnot-eighteen.png" alt="More than 81.54% of invertible 18-bit linear maps need at least 53 CNOT gates. The first size where the worst map needs more than 3(n − 1) gates is now known to lie between 8 and 18 wires."></a>
+<div class="gallerybar"><button class="zoom">Enlarge figure ↗</button>
+</div></div></article>
 <article data-type="2"><div class="paper"><div class="label">2025 &nbsp; / &nbsp; Book chapter &nbsp; / &nbsp; Emerald</div><h3><a href="https://doi.org/10.1108/978-1-83549-109-620251004">Quantum Computing’s Role in Advancing Sustainability</a></h3><p>Which sustainability decisions can we model with binary choices? In Chapter 4 of <em>Digital Transformation for Business Sustainability and Growth in Emerging Markets</em>, I examine the possibilities and limits of quantum annealing.</p>
 <div class="resources"><a class="read" href="https://www.emerald.com/books/edited-volume/16959/chapter-abstract/93951207/Quantum-Computing-s-Role-in-Advancing">Publisher abstract ↗</a>
 <a href="https://x.com/akz4p/status/2137966711815197134">X thread ↗</a></div><a class="doi" href="https://doi.org/10.1108/978-1-83549-109-620251004">DOI 10.1108/978-1-83549-109-620251004</a>
@@ -91,6 +115,6 @@
 <p>I welcome independent proof checks, related papers and small experiments. For code or a mathematical example, open a GitHub issue with the claim, your input and what you found. For a quantum benchmark or a new research idea, reach me on X.</p>
 <div class="profiles"><a href="https://github.com/akz4ol/stationary-masses-covariance/issues">Markov chains</a><a href="https://github.com/akz4ol/voter-deletion-near-alignment/issues">Voting</a><a href="https://github.com/akz4ol/autoencoder-floors/issues">Autoencoders</a><a href="https://github.com/akz4ol/fifo-packet-routing-poa/issues">Packet routing</a><a href="https://x.com/akz4p">@akz4p</a></div>
 </section></main>
-<footer class="wrap"><p>© Anup Kumar · Preprints <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Code MIT or Apache 2.0, see each repository</p><a href="#top">Back to top ↑</a></footer>
+<footer class="wrap"><p>© Anup Kumar · Preprints <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, quantum preprints Apache 2.0 · Code MIT or Apache 2.0, see each release</p><a href="#top">Back to top ↑</a></footer>
 <dialog aria-label="Expanded illustration"><button id="close">Close ×</button><img alt=""><p></p></dialog>
 </body></html>
