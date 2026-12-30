@@ -17,7 +17,7 @@ plot(0);$('#prev').onclick=()=>plot(-1);$('#next').onclick=()=>plot(1);
 all('.filters button').forEach((b,i)=>b.onclick=()=>{
  all('.filters button').forEach(x=>x.setAttribute('aria-pressed',String(b===x)));
  all('article').forEach(x=>x.hidden=!!i&&Number(x.dataset.type)!==i);
- $('sup').textContent='0'+all('article:not([hidden])').length;
+ $('sup').textContent=String(all('article:not([hidden])').length).padStart(2,'0');
 });
 const modal=$('dialog');
 all('.gallery').forEach(g=>{
