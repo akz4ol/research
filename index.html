@@ -1,10 +1,11 @@
 <!doctype html>
 <html lang="en">
 <head>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anup Kumar — Research</title>
-<meta name="description" content="Anup Kumar’s papers, Lean 4 proofs and questions about Markov chains, number theory, voting, fair division, population ethics, autoencoders, packet routing, quantum circuits and quantum optimization.">
+<meta name="description" content="Anup Kumar’s papers, Lean 4 proofs and questions about Markov chains, number theory, voting, fair division, population ethics, autoencoders, packet routing, quantum circuits, quantum optimization, stratified audits and graph reachability.">
 <link rel="stylesheet" href="site.css">
 <script src="site.js" defer></script>
 </head>
@@ -27,7 +28,15 @@
 </figure>
 </section>
 <section class="wrap" id="papers">
-<div class="heading"><h2>Publications <sup>10</sup></h2><div class="filters" aria-label="Filter publications" role="group"><button aria-pressed="true">All</button><button aria-pressed="false">Preprints</button><button aria-pressed="false">Book chapter</button></div></div>
+<div class="heading"><h2>Publications <sup>12</sup></h2><div class="filters" aria-label="Filter publications" role="group"><button aria-pressed="true">All</button><button aria-pressed="false">Preprints</button><button aria-pressed="false">Book chapter</button></div></div>
+<article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="papers/stratified-audits/index.html">The complexity of verifying mixtures of stratified audits</a></h3><p>A team can inspect one whole family or sample from both. In a ten-component example, mixing the two strategies reduces the worst-case chance of missing both omissions to 24/53. How hard is it to check a proposed mixture?</p>
+<div class="resources"><a class="read" href="papers/stratified-audits/index.html">Abstract and paper ↗</a><a href="papers/stratified-audits/preprint.pdf">PDF ↗</a><a href="https://github.com/akz4ol/audits-and-reachability">Code ↗</a></div><a class="doi" href="https://doi.org/10.5281/zenodo.25839455">DOI 10.5281/zenodo.25839455</a>
+<details><summary>Verify the results</summary><p>Lean checks the graph reduction and the grid bound under its ordering assumptions. The time bounds and W[1] classification use arguments on paper. OpenAI’s ChatGPT and Codex assisted with the mathematics, writing and code.</p></details></div>
+<div class="gallery"><a class="figurelink" href="assets/stratified-audits.svg" data-caption="Worst-case miss probability for two omissions among two families of five. The mixture uses a complete family with probability 3/53."><img src="assets/stratified-audits.svg" alt="Worst-case miss probability for two omissions among two families of five. The mixture uses a complete family with probability 3/53."></a><div class="gallerybar"><button class="zoom">Enlarge figure ↗</button></div></div></article>
+<article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="papers/threshold-reachability/index.html">Threshold reachability under edge failures: Space bounds and insertion recourse</a></h3><p>When permissions expire, a path that works today may disappear tomorrow. How much of the graph must we keep to answer reachability questions after failures?</p>
+<div class="resources"><a class="read" href="papers/threshold-reachability/index.html">Abstract and paper ↗</a><a href="papers/threshold-reachability/preprint.pdf">PDF ↗</a><a href="https://github.com/akz4ol/audits-and-reachability">Code ↗</a></div><a class="doi" href="https://doi.org/10.5281/zenodo.25839604">DOI 10.5281/zenodo.25839604</a>
+<details><summary>Verify the results</summary><p>Lean checks the randomized counting argument and the shortcut construction. The upper bound uses a published static preserver theorem. The dominator index and time analysis are proved on paper. OpenAI’s ChatGPT and Codex assisted with the mathematics, writing and code.</p></details></div>
+<div class="gallery"><a class="figurelink" href="assets/threshold-reachability.svg" data-caption="At level 2 the edge at position 2 has expired. Cutting after position 5 still leaves the terminal reachable through 5. Cutting after 4 would disconnect it."><img src="assets/threshold-reachability.svg" alt="At level 2 the edge at position 2 has expired. Cutting after position 5 still leaves the terminal reachable through 5. Cutting after 4 would disconnect it."></a><div class="gallerybar"><button class="zoom">Enlarge figure ↗</button></div></div></article>
 <article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="https://doi.org/10.5281/zenodo.25800105">Exact Error Floors for Autoencoders on Closed Manifolds, and Five Linear Features for Rotations</a></h3><p>Squeeze points on a circle or sphere into a code of the same dimension and some must come back wrong. How small can that region be? The paper gives an exact answer on spheres. It also shows that a 3 × 3 rotation matrix is determined by five linear combinations of its entries.</p>
 <div class="resources"><a class="read" href="https://doi.org/10.5281/zenodo.25800105">Read preprint ↗</a>
 <a href="https://github.com/akz4ol/autoencoder-floors">Code ↗</a>
@@ -122,13 +131,16 @@
 </section>
 <section class="band" id="questions"><div class="wrap"><div class="heading"><h2>Open questions</h2><span class="label">Research directions</span></div>
 <p>These are questions I’m exploring. If you know a result that settles one, I’d love a reference.</p>
+<details><summary>Can the grid certificate be made smaller for plans with overlapping supports?</summary><p><a href="papers/stratified-audits/index.html">The complexity of verifying mixtures of stratified audits ↗</a></p></details>
+<details><summary>What is the optimal bit bound between polynomial slack and saturation?</summary><p><a href="papers/threshold-reachability/index.html">Threshold reachability under edge failures: Space bounds and insertion recourse ↗</a></p></details>
 <details open><summary>Can the half-mass bound be attained?</summary><p>Find a strictly positive rational three-state joint law with a stationary mass of ½ whose sharp coefficient has degree exactly four. Can you certify both irreducibility and global optimality, or prove a smaller bound?</p><a href="https://github.com/akz4ol/stationary-masses-covariance/blob/main/RESEARCH_QUESTIONS.md">Explore the examples ↗</a></details>
 <details><summary>What changes when voters have different weights?</summary><p>Keep the distance to alignment measured in voters, but count majorities by total weight. For a target in 2-CNF, can a small number of distinct weights help preserve tractability? Start with two weights and compare a proposed algorithm against exhaustive search.</p><a href="https://github.com/akz4ol/voter-deletion-near-alignment/blob/main/ReviewCheck.py">See the unweighted tests ↗</a></details>
 <details><summary>How few numbers describe a four-dimensional rotation?</summary><p>Five linear features are enough for rotations in three dimensions, and that is the minimum. In four dimensions the smallest number lies between 7 and 11. Can you find a linear code with ten features, or prove that there is none?</p><a href="https://github.com/akz4ol/autoencoder-floors">See the paper and search code ↗</a></details>
 <details><summary>When does annealing help with charging schedules?</summary><p>Extend the two-van puzzle to a fleet with deadlines and varying grid emissions. Compare a classical scheduling solver and a quantum annealer on the same instances. Track feasible solutions, elapsed time and estimated emissions, including the cost of preparing each model.</p><a href="https://x.com/akz4p/status/2137966711815197134">Start with the puzzle ↗</a></details>
 </div></section>
 <section id="collaborate" class="wrap"><div class="label"><i></i> Collaboration</div><h2>Have a counterexample?</h2>
-<p>I welcome independent proof checks, related papers and small experiments. For code or a mathematical example, open a GitHub issue with the claim, your input and what you found. For a quantum benchmark or a new research idea, reach me on X.</p>
+<p>I welcome alternative <a href="papers/stratified-audits/index.html">audit grids</a> and tighter <a href="papers/threshold-reachability/index.html">reachability bounds</a>.</p>
+<p>For both papers, <a href="https://github.com/akz4ol/audits-and-reachability/issues">open a replication issue</a>. I welcome independent proof checks, related papers and small experiments. For code or a mathematical example, open a GitHub issue with the claim, your input and what you found. For a quantum benchmark or a new research idea, reach me on X.</p>
 <div class="profiles"><a href="https://github.com/akz4ol/stationary-masses-covariance/issues">Markov chains</a><a href="https://github.com/akz4ol/voter-deletion-near-alignment/issues">Voting</a><a href="https://github.com/akz4ol/autoencoder-floors/issues">Autoencoders</a><a href="https://github.com/akz4ol/fifo-packet-routing-poa/issues">Packet routing</a><a href="https://github.com/akz4ol/arrhenius-sixth-theorem/issues">Population ethics</a><a href="https://x.com/akz4p">@akz4p</a></div>
 </section></main>
 <footer class="wrap"><p>© Anup Kumar · Preprints <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, quantum preprints Apache 2.0 · Code MIT or Apache 2.0, see each release</p><a href="#top">Back to top ↑</a></footer>
