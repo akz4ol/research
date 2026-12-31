@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anup Kumar — Research</title>
-<meta name="description" content="Anup Kumar’s papers, Lean 4 proofs and questions about Markov chains, number theory, voting, fair division, autoencoders, packet routing, quantum circuits and quantum optimization.">
+<meta name="description" content="Anup Kumar’s papers, Lean 4 proofs and questions about Markov chains, number theory, voting, fair division, population ethics, autoencoders, packet routing, quantum circuits and quantum optimization.">
 <link rel="stylesheet" href="site.css">
 <script src="site.js" defer></script>
 </head>
@@ -27,7 +27,7 @@
 </figure>
 </section>
 <section class="wrap" id="papers">
-<div class="heading"><h2>Publications <sup>09</sup></h2><div class="filters" aria-label="Filter publications" role="group"><button aria-pressed="true">All</button><button aria-pressed="false">Preprints</button><button aria-pressed="false">Book chapter</button></div></div>
+<div class="heading"><h2>Publications <sup>10</sup></h2><div class="filters" aria-label="Filter publications" role="group"><button aria-pressed="true">All</button><button aria-pressed="false">Preprints</button><button aria-pressed="false">Book chapter</button></div></div>
 <article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="https://doi.org/10.5281/zenodo.25800105">Exact Error Floors for Autoencoders on Closed Manifolds, and Five Linear Features for Rotations</a></h3><p>Squeeze points on a circle or sphere into a code of the same dimension and some must come back wrong. How small can that region be? The paper gives an exact answer on spheres. It also shows that a 3 × 3 rotation matrix is determined by five linear combinations of its entries.</p>
 <div class="resources"><a class="read" href="https://doi.org/10.5281/zenodo.25800105">Read preprint ↗</a>
 <a href="https://github.com/akz4ol/autoencoder-floors">Code ↗</a>
@@ -71,6 +71,14 @@
 <a class="figurelink" href="assets/voter-grid.png" data-caption="A separate example of grid avoidance. Four of twenty points escape both boxes, at (1,4), (2,4), (4,1) and (5,1)."><img src="assets/voter-grid.png" alt="A separate example of grid avoidance. Four of twenty points escape both boxes, at (1,4), (2,4), (4,1) and (5,1)."></a>
 <div class="gallerybar"><button class="zoom">Enlarge figure ↗</button>
 <button class="cycle">Figure 1 / 2 &nbsp; →</button>
+</div></div></article>
+<article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="https://doi.org/10.5281/zenodo.25822674">A Machine-Checked Proof of Arrhenius’s Sixth Impossibility Theorem, Repaired</a></h3><p>Can we rank populations of different sizes and welfare levels without breaking any of five plausible rules? Arrhenius’s theorem said no, but <a href="https://doi.org/10.5281/zenodo.24549568" style="text-decoration:underline">Sarkisyan</a> showed that it is false as stated. This paper proves that the answer is no once one rule is strengthened. The argument is close to an earlier one by <a href="https://users.ox.ac.uk/~mert2060/webfiles/Reconstructing-Arrhenius-for-web.pdf" style="text-decoration:underline">Thomas</a>.</p>
+<div class="resources"><a class="read" href="https://doi.org/10.5281/zenodo.25822674">Read preprint ↗</a>
+<a href="https://github.com/akz4ol/arrhenius-sixth-theorem">Code ↗</a></div><a class="doi" href="https://doi.org/10.5281/zenodo.25822674">DOI 10.5281/zenodo.25822674</a>
+<details><summary>Verify the results</summary><p>Lean 4 checks the repaired theorem and shows that none of the five rules can be dropped. It does not check that the formal rules match the published ones, and no independent expert has reviewed them. The mathematics, proofs and text were produced by Claude, an AI model by Anthropic. Run <code>lake exe cache get</code> and then <code>sh verify.sh</code> in the repository. The full check last passed on 31 December 2026, from a fresh copy of the public code.</p><a href="https://github.com/akz4ol/arrhenius-sixth-theorem#check-it">Proof guide ↗</a> · <a href="https://github.com/akz4ol/arrhenius-sixth-theorem/tree/v1.0.0">Version 1.0.0 ↗</a><p><a href="https://doi.org/10.5281/zenodo.25822696">Software DOI 10.5281/zenodo.25822696</a></p></details>
+</div><div class="gallery">
+<a class="figurelink" href="assets/population-five.png" data-caption="Drop any one of the five rules and some ranking of populations meets the other four. Without egalitarian dominance: all populations equally good. Without general non-extreme priority: least suffering first, then total welfare. Without non-elitism: very good lives minus suffering, then total welfare. Without weak non-sadism: total welfare above a critical level of 4. Without the repaired weak quality addition: total welfare. No ranking meets all five."><img src="assets/population-five.png" alt="Drop any one of the five rules and some ranking of populations meets the other four. Without egalitarian dominance: all populations equally good. Without general non-extreme priority: least suffering first, then total welfare. Without non-elitism: very good lives minus suffering, then total welfare. Without weak non-sadism: total welfare above a critical level of 4. Without the repaired weak quality addition: total welfare. No ranking meets all five."></a>
+<div class="gallerybar"><button class="zoom">Enlarge figure ↗</button>
 </div></div></article>
 <article data-type="1"><div class="paper"><div class="label">2026 &nbsp; / &nbsp; Preprint</div><h3><a href="https://doi.org/10.5281/zenodo.25785476">A solver check of complete EFX for four additive agents and eleven goods</a></h3><p>Can eleven items always be shared among four people so that nobody envies another share once any one item is taken out of it? <a href="https://arxiv.org/abs/2612.45371" style="text-decoration:underline">Bu, He, Jin and Tao</a> announced a proof for any number of items. This note checks the eleven-item case by a separate computation.</p>
 <div class="resources"><a class="read" href="https://doi.org/10.5281/zenodo.25785476">Read preprint ↗</a>
@@ -121,7 +129,7 @@
 </div></section>
 <section id="collaborate" class="wrap"><div class="label"><i></i> Collaboration</div><h2>Have a counterexample?</h2>
 <p>I welcome independent proof checks, related papers and small experiments. For code or a mathematical example, open a GitHub issue with the claim, your input and what you found. For a quantum benchmark or a new research idea, reach me on X.</p>
-<div class="profiles"><a href="https://github.com/akz4ol/stationary-masses-covariance/issues">Markov chains</a><a href="https://github.com/akz4ol/voter-deletion-near-alignment/issues">Voting</a><a href="https://github.com/akz4ol/autoencoder-floors/issues">Autoencoders</a><a href="https://github.com/akz4ol/fifo-packet-routing-poa/issues">Packet routing</a><a href="https://x.com/akz4p">@akz4p</a></div>
+<div class="profiles"><a href="https://github.com/akz4ol/stationary-masses-covariance/issues">Markov chains</a><a href="https://github.com/akz4ol/voter-deletion-near-alignment/issues">Voting</a><a href="https://github.com/akz4ol/autoencoder-floors/issues">Autoencoders</a><a href="https://github.com/akz4ol/fifo-packet-routing-poa/issues">Packet routing</a><a href="https://github.com/akz4ol/arrhenius-sixth-theorem/issues">Population ethics</a><a href="https://x.com/akz4p">@akz4p</a></div>
 </section></main>
 <footer class="wrap"><p>© Anup Kumar · Preprints <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, quantum preprints Apache 2.0 · Code MIT or Apache 2.0, see each release</p><a href="#top">Back to top ↑</a></footer>
 <dialog aria-label="Expanded illustration"><button id="close">Close ×</button><img alt=""><p></p></dialog>
